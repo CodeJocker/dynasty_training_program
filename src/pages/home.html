@@ -5,103 +5,208 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>home</title>
     <link href="../styles/output.css" rel="stylesheet" />
-    <style>
-      * {
-        margin: 0;
-      }
-      .logo {
-        font-size: large;
-      }
-      #div2 {
-        font-size: xx-large;
-        color: white;
-      }
-      .head1 {
-        font-size: medium;
-        font-weight: 700;
-        background-color: #0f0e47;
-        padding: 15px;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
-          sans-serif;
-        color: white;
-        display: flex;
-        justify-content: space-between;
-      }
-      .head1 .logo {
-        font-size: larger;
-      }
-      .links {
-        display: flex;
-        align-items: center;
-        column-gap: 20px;
-        font-weight: 500;
-      }
-      .all {
-        width: 100%;
-        height: 100vh;
-      }
-      .content {
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: 100%;
-        background-color: #0f0e47;
-        column-gap: 50px;
-        padding-left: 20px;
-        padding-right: 20px;
-      }
-      .get-started {
-        background-color: #0f0e47;
-        padding: 10px;
-        border-radius: 5px;
-        border: none;
-        font-weight: 500;
-        color: whitesmoke;
-      }
-      .image {
-        width: 100%;
-        flex: 1 1 auto;
-      }
-      .image img {
-        width: 80%;
-        height: 50vh;
-        border-radius: 20px;
-      }
-    </style>
   </head>
-  <body>
+  <body class="bg-gray-200 min-h-screen">
     <div class="all">
-      <div class="head1">
-        <h1 class="logo" id="logo">Home page</h1>
-
-        <div class="links">
-          <a href="">Home</a>
-          <a href="">About</a>
-          <a href="">Contact</a>
+      <div
+        class="navbar flex items-center justify-between py-5 px-16 bg-[#0f0e47]s bg-white"
+      >
+        <div class="logo text-black text-2xl font-extrabold">
+          Cars <span class="text-blue-300">Express</span>
         </div>
+        <div class="links md:flex items-center gap-x-8 hidden">
+          <a
+            href="./home.html"
+            class="text-black font-semibold hover:scale-105 hover:text-blue-500 duration-200"
+            >Home</a
+          >
+          <a
+            href="./about.html"
+            class="text-black font-semibold hover:scale-105 hover:text-blue-500 duration-200"
+            >About</a
+          >
+          <a
+            href="./contact.html"
+            class="text-black font-semibold hover:scale-105 hover:text-blue-500 duration-200"
+            >Contact</a
+          >
+        </div>
+        <!-- mobile screen to go here -->
       </div>
-      <div class="content">
-        <div class="w-1/2">
-            <div class="head">
-                <h1 class="text-[#8686AC] text-3xl">About Us</h1>
+      <!-- home page main contents goes here -->
+      <main class="w-full h-[50vh]">
+        <div class="hero w-full h-full bg-cover bg-center">
+          <div
+            class="w-full h-[50vh] bg-black/70 flex items-center justify-center"
+          >
+            <div class="title">
+              <h1 class="text-6xl font-extrabold text-white">
+                Find your perfect Car
+              </h1>
             </div>
-          <h1 class="text-xl text-white">
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Possimus
-            soluta cupiditate officia incidunt sed vero, minima doloribus
-            facere. Explicabo hic suscipit error tempora perferendis quisquam
-            voluptas eos amet nisi nulla.
-          </h1>
-          <div class="button py-3">
-            <button class="get-started bg-[#0f0e47]">Learn More</button>
           </div>
         </div>
-        <div class="image">
-          <img src="../../assets/img (1).jpg" alt="car image" />
+        <div class="contents">
+          <!-- contents title -->
+          <div class="contents-title flex justify-center py-5">
+            <h1 class="text-3xl font-extrabold">Get to choose the best</h1>
+          </div>
+          <!-- contents image contents -->
+          <div class="p-5">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+              <!-- card 1 -->
+              <div
+                class="cusror-pointer card1 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <a href="./about.html">
+                      <button
+                        class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                      >
+                        Learn More
+                      </button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="cusror-pointer card6 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <a href="./about.html">
+                      <button
+                        class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                      >
+                        Learn More
+                      </button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="cusror-pointer card3 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <a href="./about.html">
+                      <button
+                        class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                      >
+                        Learn More
+                      </button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <!-- second row -->
+              <div
+                class="cusror-pointer card4 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <button
+                      class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                    >
+                      Learn More
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="cusror-pointer card2 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <button
+                      class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                    >
+                      Learn More
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="cusror-pointer card5 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <button
+                      class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                    >
+                      Learn More
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- third row -->
+              <div
+                class="cusror-pointer card7 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <button
+                      class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                    >
+                      Learn More
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="cusror-pointer card9 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <button
+                      class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                    >
+                      Learn More
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="cusror-pointer card8 rounded-xl bg-cover bg-center h-72 hover:scale-105 duration-200"
+              >
+                <div class="h-72 bg-black/20 rounded-xl hover:bg-black/60 group">
+                  <div
+                    class="button group-hover:flex items-center justify-center h-72 hidden"
+                  >
+                    <button
+                      class="p-3 bg-red-600 text-white cursor-pointer hover:bg-red-700 duration-200"
+                    >
+                      Learn More
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
+        <!-- footer down here -->
+        <footer class="bg-gray-800 h-20 text-white text-center py-4 flex items-center justify-center">
+    <p class="text-sm">&copy; 2025 Cars Express. All rights reserved.</p>
+    </footer>
+      </main>
+
     </div>
-    <script src="../js/scripts.js"></script>
   </body>
 </html>
