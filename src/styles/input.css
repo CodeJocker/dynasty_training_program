@@ -12,3 +12,14 @@
 .bg-4 {
     background-image: url('../assets/jesus-cross-3840x2160-11732.jpg');
 }
+.bg-image1 {
+    background-image: url('../images/image.jpg');
+}
+
+.bg-image2{
+    background-image: url('../images/image1.jpg');
+}
+
+.bg-image3{
+    background-image: url('../images/image2.jpg');
+}
