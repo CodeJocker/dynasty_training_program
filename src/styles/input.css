@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+.bg-1 {
+    background-image: url('../assets/jesus-cross-sunset-orange-sky-silhouette-religion-faith-3840x2160-5483.jpg');
+}
+.bg-2 {
+    background-image: url('../assets/White Simple Creative Quote Facebook Post.png');
+}
+.bg-3 {
+    background-image: url('../assets/jesus-cross-3840x2160-11732.jpg');
+}
+.bg-4 {
+    background-image: url('../assets/jesus-cross-3840x2160-11732.jpg');
+}

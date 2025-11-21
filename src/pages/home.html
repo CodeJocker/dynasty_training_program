@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="../styles/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- navbar here -->
+    <div
+      class="navbar w-full bg-blue-900 p-5 flex items-center justify-between z-20 fixed"
+    >
+      <!-- logo goes here -->
+      <div class="logo">
+        <h1 class="text-white text-2xl font-semibold">U Rwanda</h1>
+      </div>
+      <!-- links goes here -->
+      <div class="link hidden md:flex md:items-center gap-x-5">
+        <a href="./home.html" class="text-white text-2xl hover:text-blue-500 duration-200"
+          >HOME</a
+        >
+        <a href="" class="text-white text-2xl hover:text-blue-500 duration-200"
+          >ABOUT US</a
+        >
+        <a href="" class="text-white text-2xl hover:text-blue-500 duration-200"
+          >CONTACT</a
+        >
+      </div>
+      <!-- register goes here -->
+      <div class="register">
+        <a href="./LoginRegister.html">
+        <button
+          class="py-2 px-6 bg-white text-lg font-semibold border border-white hover:bg-blue-800 hover:text-white duration-300"
+        >
+          Register
+        </button>
+        </a>
+      </div>
+      <!-- mobile screen  -->
+      <!-- menu icon goes here -->
+    </div>
+
+    <!-- main contents -->
+    <main>
+      <!-- hero sectio with the video -->
+      <div class="relative h-[80vh] w-full overflow-hidden">
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          class="w-full h-full object-cover absolute top-0 left-0"
+        >
+          <source src="../assets/videos/video4.mp4" type="video/mp4" />
+        </video>
+        <!-- add the dark overlay on the video -->
+        <div class="absolute left-0 top-0 w-full h-full bg-black/70"></div>
+      </div>
+      <!-- add the side div  -->
+      <div
+        class="md:w-[35%] w-full absolute z-20 top-1/2 transform -translate-y-64 p-5 space-y-3 border-t-2 border-b-2 border-blue-600 bg-black/70"
+      >
+        <div class="upper">
+          <h1 class="text-5xl text-white font-bold">
+            EDUCATE, LEARN & RESEARCH IN RWANDA
+          </h1>
+        </div>
+        <div class="middle">
+          <h1 class="text-3xl font-semibold text-white">
+            WITH UR AT THE FOREFRONT
+          </h1>
+        </div>
+        <div class="lower">
+          <h1 class="text-white text-xl">
+            UR is actively pursuing solutions to urgent developmental challenges
+            and is seeking meaningful, equitable, empowering, enlightening, and
+            mutually beneficial partnerships to access global knowledge and
+            expertise.
+          </h1>
+        </div>
+      </div>
+
+      <!-- quick figures side -->
+      <div class="py-5 ">
+        <!-- quick fix headers -->
+        <div class="title w-full flex justify-center">
+          <h1 class="text-black text-4xl font-semibold">Quick Figures</h1>
+        </div>
+        <!-- cards start here -->
+        <div
+          class="cards grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 w-full"
+        >
+          <!-- first card goes here -->
+          <div class="first flex flex-col items-center p-5 w-full">
+            <h1 class="text-blue-700 text-4xl font-bold">90000</h1>
+            <h1 class="text-xl font-semibold text-black">Total students</h1>
+          </div>
+          <!-- second card goes here -->
+          <div class="second flex flex-col items-center p-5 w-full">
+            <h1 class="text-blue-700 text-4xl font-bold">90K</h1>
+            <h1 class="text-xl font-semibold text-black">Total enrolls</h1>
+          </div>
+          <!-- thrid card goes here -->
+          <div class="third flex flex-col items-center p-5 w-full">
+            <h1 class="text-blue-700 text-4xl font-bold">70K</h1>
+            <h1 class="text-xl font-semibold text-black">Total Graduations</h1>
+          </div>
+          <!-- forth card goes here -->
+          <div class="forth flex flex-col items-center p-5 w-full">
+            <h1 class="text-blue-700 text-4xl font-bold">80%</h1>
+            <h1 class="text-xl font-semibold text-black">Total Success Rate</h1>
+          </div>
+        </div>
+      </div>
+
+      <!-- latest in search goes here -->
+      <div class="py-5 bg-slate-200/70 flex flex-col gap-y-5">
+        <!-- section header goes here -->
+        <div class="title w-full flex justify-center">
+          <h1 class="text-blue-900 text-4xl font-semibold">
+            Latest in Research
+          </h1>
+        </div>
+        <!--  latest research cards start here -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 w-full gap-5"
+        >
+          <!-- first card goes here -->
+          <div class="cursor-pointer p-3 w-full flex flex-col bg-white hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-1 w-full bg-cover bg-center h-48"></div>
+            <!-- desc side goes here -->
+            <div>
+              <!-- category  -->
+              <div class="bg-blue-800 w-1/2 px-1">
+                <h1 class="text-white font-semibold text-lg">Public Health</h1>
+              </div>
+              <!-- downward description side -->
+              <div>
+                <h1 class="text-black font-semibold w-full line-clamp-2">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Maxime iure exercitationem provident voluptates, est minima.
+                  Ratione repellat eveniet sequi amet aliquid et sed iusto, sunt
+                  quisquam optio consequuntur natus quam!
+                </h1>
+              </div>
+            </div>
+          </div>
+          <!-- second card goes here -->
+          <div class="cursor-pointer p-3 w-full flex flex-col bg-white hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-2 w-full bg-cover bg-center h-48"></div>
+            <!-- desc side goes here -->
+            <div>
+              <!-- category  -->
+              <div class="bg-blue-800 w-1/2 px-1">
+                <h1 class="text-white font-semibold text-lg">Food Science</h1>
+              </div>
+              <!-- downward description side -->
+              <div>
+                <h1 class="text-black font-semibold w-full line-clamp-2">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Maxime iure exercitationem provident voluptates, est minima.
+                  Ratione repellat eveniet sequi amet aliquid et sed iusto, sunt
+                  quisquam optio consequuntur natus quam!
+                </h1>
+              </div>
+            </div>
+          </div>
+          <!-- third card goes here -->
+          <div class="cursor-pointer p-3 w-full flex flex-col bg-white hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-3 w-full bg-cover bg-center h-48"></div>
+            <!-- desc side goes here -->
+            <div>
+              <!-- category  -->
+              <div class="bg-blue-800 w-1/2 px-1">
+                <h1 class="text-white font-semibold text-lg">Public Health</h1>
+              </div>
+              <!-- downward description side -->
+              <div>
+                <h1 class="text-black font-semibold w-full line-clamp-2">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Maxime iure exercitationem provident voluptates, est minima.
+                  Ratione repellat eveniet sequi amet aliquid et sed iusto, sunt
+                  quisquam optio consequuntur natus quam!
+                </h1>
+              </div>
+            </div>
+          </div>
+          <!-- forth card goes here -->
+          <div class="cursor-pointer p-3 w-full flex flex-col bg-white hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-4 w-full bg-cover bg-center h-48"></div>
+            <!-- desc side goes here -->
+            <div>
+              <!-- category  -->
+              <div class="bg-blue-800 w-1/2 px-1">
+                <h1 class="text-white font-semibold text-lg">Innovation</h1>
+              </div>
+              <!-- downward description side -->
+              <div>
+                <h1 class="text-black font-semibold w-full line-clamp-2">
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Maxime iure exercitationem provident voluptates, est minima.
+                  Ratione repellat eveniet sequi amet aliquid et sed iusto, sunt
+                  quisquam optio consequuntur natus quam!
+                </h1>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- offers section -->
+      <div class="w-full min-h-[35vh] bg-4 bg-cover bg-center">
+        <div
+          class="bg-black/70 min-h-[35vh] w-full flex flex-col gap-y-3 justify-center items-center"
+        >
+          <!-- first title side -->
+          <div class="title">
+            <h1 class="text-white text-3xl text-center">
+              <span class="font-bold"
+                >40% Offer First
+                <span class="text-blue-700">100 Students</span> For Featured </span
+              ><span>Topics by Educational Category</span>
+            </h1>
+          </div>
+          <!-- description side -->
+          <div class="desc lg:w-1/2">
+            <h1 class="text-center text-white line-clamp-3">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem
+              aspernatur magnam eos quidem exercitationem, at reiciendis aut
+              sit. Facilis, architecto! Delectus deserunt cupiditate voluptate a
+              nesciunt minima iure sint ipsa.
+            </h1>
+          </div>
+          <!-- the down buttons side  -->
+          <div class="down-buttons">
+            <button
+              class="cursor-pointer font-semibold text-white py-2 px-6 border-none bg-blue-600 hover:bg-blue-800 duration-200"
+            >
+              JOIN WITH US
+            </button>
+            <button
+              class="cursor-pointer font-semibold text-white py-2 px-6 border border-white hover:bg-white hover:text-black duration-200"
+            >
+              BECOME A TEACHER
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- discover side -->
+      <div class="w-full p-5 flex flex-col gap-y-5 bg-slate-200/50">
+        <!-- title goes here -->
+        <div class="title w-full flex justify-center">
+          <h1 class="text-4xl text-blue-800 font-semibold">Discover</h1>
+        </div>
+        <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          <!-- card 1 goes here -->
+          <div class="cursor-pointer w-full px-3 py-5 bg-white shadow-lg hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-1 bg-cover bg-center w-full h-56"></div>
+            <!-- desc side goes here -->
+             <div class="flex justify-center w-full">
+              <h1 class="text-black text-xl ">ADMISSION STATUS(2025-2026)</h1>
+             </div>
+          </div>
+          <!-- second  card goes here -->
+           <div class="cursor-pointer w-full px-3 py-5 bg-white shadow-lg hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-1 bg-cover bg-center w-full h-56"></div>
+            <!-- desc side goes here -->
+             <div class="flex justify-center w-full">
+              <h1 class="text-black text-xl ">ADMISSION STATUS(2025-2026)</h1>
+             </div>
+          </div>
+          <!-- third card goes here -->
+           <div class="cursor-pointer w-full px-3 py-5 bg-white shadow-lg hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-1 bg-cover bg-center w-full h-56"></div>
+            <!-- desc side goes here -->
+             <div class="flex justify-center w-full">
+              <h1 class="text-black text-xl ">ADMISSION STATUS(2025-2026)</h1>
+             </div>
+          </div>
+          <!-- forth card goes here -->
+           <div class="cursor-pointer w-full px-3 py-5 bg-white shadow-lg hover:scale-105 duration-300">
+            <!-- image div goes here -->
+            <div class="bg-1 bg-cover bg-center w-full h-56"></div>
+            <!-- desc side goes here -->
+             <div class="flex justify-center w-full">
+              <h1 class="text-black text-xl ">ADMISSION STATUS(2025-2026)</h1>
+             </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- footer goes here -->
+    <div class="w-full bg-blue-900 flex flex-col border-t border-white">
+      <div
+        class="upper flex-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 px-10 py-10"
+      >
+        <!-- first div -->
+        <div class="about">
+          <!-- title goes here -->
+          <div class="title">
+            <h1 class="text-xl font-semibold text-white">ABOUT US</h1>
+          </div>
+          <!-- description goes here -->
+          <div class="desc flex flex-col gap-y-3 py-8">
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Story
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Vision & Mission
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Governance structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Current Leadership
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Offices
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Facts and Figures
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Policies & Guidelines
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Organizational Structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Network
+            </h1>
+          </div>
+        </div>
+        <!-- second div -->
+        <div class="about">
+          <!-- title goes here -->
+          <div class="title">
+            <h1 class="text-xl font-semibold text-white">ABOUT US</h1>
+          </div>
+          <!-- description goes here -->
+          <div class="desc flex flex-col gap-y-3 py-8">
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Story
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Vision & Mission
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Governance structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Current Leadership
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Offices
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Facts and Figures
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Policies & Guidelines
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Organizational Structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Network
+            </h1>
+          </div>
+        </div>
+        <!-- third div -->
+        <div class="about">
+          <!-- title goes here -->
+          <div class="title">
+            <h1 class="text-xl font-semibold text-white">ABOUT US</h1>
+          </div>
+          <!-- description goes here -->
+          <div class="desc flex flex-col gap-y-3 py-8">
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Story
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Vision & Mission
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Governance structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Current Leadership
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Offices
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Facts and Figures
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Policies & Guidelines
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Organizational Structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Network
+            </h1>
+          </div>
+        </div>
+        <!-- forth div -->
+        <div class="about">
+          <!-- title goes here -->
+          <div class="title">
+            <h1 class="text-xl font-semibold text-white">ABOUT US</h1>
+          </div>
+          <!-- description goes here -->
+          <div class="desc flex flex-col gap-y-3 py-8">
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Story
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Vision & Mission
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Governance structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Current Leadership
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Offices
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Facts and Figures
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Policies & Guidelines
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Organizational Structure
+            </h1>
+            <h1
+              class="text-white text-lg cursor-pointer hover:translate-x-3 duration-300"
+            >
+              Our Network
+            </h1>
+          </div>
+        </div>
+      </div>
+      <!-- copywright side here -->
+      <div
+        class="lower w-full bg-blue-700 flex items-center justify-center p-5"
+      >
+        <h1 class="text-white text-xl font-semibold">
+          © University of Rwanda. All Right Reserved
+        </h1>
+      </div>
+    </div>
+  </body>
+</html>
