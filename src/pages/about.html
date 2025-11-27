@@ -1,116 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - U Rwanda</title>
+    <link rel="stylesheet" href="../styles/output.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About us</title>
-  <link rel="stylesheet" href="../styles/output.css">
-</head>
-
-<body>
-
-  <!-- About us section  -->
-  <div class="bg-image1 h-[50vh] bg-cover bg-center bg-no-repeat">
-
-    <!-- About us upper part with images -->
-    <div class="image bg-slate-800/70 h-full w-full flex flex-col gap-y-5 items-center justify-center">
-      <div class="title">
-        <h1 class="text-5xl text-white font-bold">Our Story</h1>
+  <body class="bg-gray-50 font-sans leading-normal tracking-normal flex flex-col min-h-screen">
+    <!-- Navbar -->
+    <div
+      class="navbar w-full bg-blue-950 p-5 flex items-center justify-between z-30 fixed top-0 shadow-md"
+    >
+      <!-- logo -->
+      <div class="logo">
+        <h1 class="text-white text-2xl font-bold tracking-wide">U Rwanda</h1>
       </div>
-
-      <div class="content">
-        <div class="flex flex-row gap-x-3">
-          <a href="" class="text-white font-semibold">
-            Home
-          </a>
-          <span class="text-white  font-extrabold">
-            >
-          </span>
-          <h1 class="text-white font-semibold">
-            About the Akagera University
-          </h1>
-        </div>
+      <!-- links -->
+      <div class="link hidden md:flex md:items-center gap-x-8">
+        <a
+          href="./home.html"
+          class="text-gray-300 hover:text-white text-sm font-medium tracking-wider transition-colors"
+          >HOME</a
+        >
+        <a
+          href="./about.html"
+          class="text-white text-sm font-medium tracking-wider border-b-2 border-blue-500 pb-1"
+          >ABOUT US</a
+        >
+        <a
+          href="./contact-us.html"
+          class="text-gray-300 hover:text-white text-sm font-medium tracking-wider transition-colors"
+          >CONTACT</a
+        >
+      </div>
+      <!-- CTA -->
+      <div class="register">
+        <a href="./LoginRegister.html">
+          <button
+            class="py-2 px-6 bg-blue-600 text-white text-sm font-semibold rounded-full hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-500/30"
+          >
+            Get Started
+          </button>
+        </a>
       </div>
     </div>
 
-    <!-- About us lower part with words -->
-    <div class="lower-part px-24 mt-7 w-full">
-      <div class="tittle text-3xl">
-        <h1 class="text-blue-600">
-          About the Akagera University
-        </h1>
+    <!-- Main Content -->
+    <main class="flex-auto pt-20">
+      <!-- Hero Section -->
+      <div class="relative h-[50vh] w-full overflow-hidden">
+        <div class="absolute inset-0 bg-image3 bg-cover bg-center bg-no-repeat transform scale-105 hover:scale-100 transition-transform duration-[20s]"></div>
+        <div class="absolute inset-0 bg-black/60"></div>
+        <div class="relative h-full flex flex-col items-center justify-center text-white text-center px-4">
+          <h1 class="text-5xl md:text-6xl font-bold mb-4 tracking-tight">Our Story</h1>
+          <nav class="text-sm md:text-base flex items-center gap-2 text-gray-300">
+            <a href="./home.html" class="hover:text-white transition-colors">Home</a>
+            <span>/</span>
+            <span class="text-white font-medium">About U Rwanda</span>
+          </nav>
+        </div>
       </div>
 
+      <!-- Content Section -->
+      <div class="max-w-4xl mx-auto px-6 py-16">
+        
+        <div class="mb-12 border-l-4 border-blue-600 pl-6">
+           <h2 class="text-3xl font-bold text-blue-900 mb-2">About the University of Rwanda</h2>
+           <p class="text-xl text-gray-600">A legacy of excellence in education and research.</p>
+        </div>
 
-      <div class="bg-cover bg-no-repeat bg-center my-5">
-        <img src="../images/image1.jpg" alt="" srcset="">
+        <div class="prose prose-lg prose-blue text-gray-600 max-w-none space-y-6 leading-relaxed">
+          <p>
+            The <strong class="text-gray-800">University of Rwanda (UR)</strong> is a public higher learning institution that exemplifies the transformative power of education in shaping societies. Established in 2013 by Law N° 71/2013 of 10/09/2013, UR emerged from the Government of Rwanda's bold vision to unify the country's fragmented higher education system into a single, world-class university.
+          </p>
+          
+          <p>
+            This historic merger brought together 14 institutions, including 7 public higher learning institutions (notably, the former National University of Rwanda established in 1963), 5 nursing schools, and 2 teacher-training colleges. Together, they contributed their unique legacies and expertise to create a university dedicated to driving Rwanda's development goals through excellence in education, research, and community service.
+          </p>
+
+          <div class="my-10 bg-blue-50 border border-blue-100 rounded-2xl p-8">
+            <p class="font-semibold text-blue-900 mb-4 text-lg">
+              UR operates a collegiate model governed by the revised Law N° 053/2024. Led by a Vice-Chancellor, it comprises seven Colleges:
+            </p>
+            <ul class="grid md:grid-cols-2 gap-3 list-none pl-0">
+              <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> College of Arts and Social Sciences (CASS)</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> College of Agriculture (CAVM)</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> College of Business and Economics (CBE)</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> College of Education (CE)</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> College of Medicine & Health Sciences (CMHS)</li>
+              <li class="flex items-center gap-2"><span class="w-2 h-2 bg-blue-500 rounded-full"></span> College of Science and Technology (CST)</li>
+            </ul>
+          </div>
+
+          <p>
+            As a leader in research and innovation, UR collaborates globally to champion transformative solutions in fields such as public health, climate change, education, business, and technology. Its <span class="font-semibold text-blue-700">nine (9) Centers of Excellence</span> highlight its commitment to advancing knowledge and fostering sustainable development.
+          </p>
+
+          <p>
+            UR is dedicated to inclusivity, ensuring equitable access to education while aligning programs with labor market needs and emerging trends like Artificial Intelligence and Aviation. Over its first decade, UR has produced thousands of graduates who are driving Rwanda's transformation and making a global impact.
+          </p>
+
+          <blockquote class="text-2xl font-serif italic text-gray-800 border-l-4 border-blue-900 pl-6 py-2 my-8">
+            "With a vision rooted in national development, the University of Rwanda is a beacon of hope, resilience, and innovation—empowering the next generation of leaders."
+          </blockquote>
+        </div>
       </div>
+    </main>
 
+    <!-- Footer -->
+    <footer class="w-full bg-blue-950 text-white pt-16 pb-8 border-t border-blue-800/30">
+      <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Col 1: Brand & Info -->
+        <div class="space-y-4">
+          <h2 class="text-2xl font-bold">U Rwanda</h2>
+          <p class="text-blue-200 text-sm leading-relaxed">
+            The University of Rwanda is a public collegiate university based in Kigali, Rwanda. We are committed to graduating the next generation of leaders.
+          </p>
+        </div>
 
-      <div class="about-us-content text-gray-500 sm:text-md flex flex-col gap-2">
-        <p>
-          The Akagera University, a public higher learning institution, exemplifies the transformative power of
-          education in shaping societies. Established in 2013 by Law N° 71/2013 of 10/09/2013, UR emerged from the
-          Government of Rwanda's bold vision to unify the country's fragmented higher education system into a single,
-          world-class university.
-        </p>
-        <p>
-          This historic merger brought together 14 institutions, including 7 public higher learning institutions
-          (notably, the former National Akagera University established in 1963 and 6 other higher learning
-          institutions), 5 nursing schools, and 2 teacher-training colleges. Together, they contributed their unique
-          legacies and expertise to create a university dedicated to driving Rwanda's development goals through
-          excellence in education, research,
-          and community service.
-        </p>
-        <p>
-
-          UR operates a collegiate model. Governed by the revised Law N° 053/2024 of 07/06/2024, the UR is led by a
-          Vice-Chancellor and CEO, supported by three Deputy Vice-Chancellors, with seven Colleges headed by Principals
-          and under each college are schools, research centers, and departments.
-        </p>
-
-        <div class="list py-5">
-          <h1>The seven colleges include:</h1>
-          <ul class="list-disc px-10">
-            <li> College of Arts and Social Sciences (CASS)</li>
-            <li>College of Agriculture, Forestry and Food Sciences (CAFF)</li>
-            <li>College of Business and Economics (CBE)</li>
-            <li>College of Education (CE)</li>
-            <li> College of Medicine and Health Sciences (CMHS)</li>
-            <li>College of Science and Technology (CST)</li>
-            <li>College of Veterinary Medicine and Animal Sciences (CVAS)</li>
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4 border-b border-blue-800 pb-2 inline-block">Quick Links</h3>
+          <ul class="space-y-2 text-sm text-blue-200">
+            <li><a href="about.html" class="hover:text-white hover:translate-x-1 transition-transform inline-block">About Us</a></li>
+            <li><a href="contact-us.html" class="hover:text-white hover:translate-x-1 transition-transform inline-block">Contact Us</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">Admissions</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">Research</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">E-Learning</a></li>
           </ul>
-          <h1>
-            This structure ensures that the university is well-positioned to deliver specialized and multidisciplinary
-            programs that address national and global challenges.
-          </h1>
         </div>
 
-        <p>
-          As a leader in research and innovation, UR collaborates globally to champion transformative solutions in
-          fields such as public health, climate change, educations, business and technology. Its nine (9) Centers of
-          Excellence highlight its commitment to advancing knowledge and fostering sustainable development.
-        </p>
+        <!-- Col 3: Colleges -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4 border-b border-blue-800 pb-2 inline-block">Colleges</h3>
+          <ul class="space-y-2 text-sm text-blue-200">
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">CST - Science & Technology</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">CBE - Business & Economics</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">CMHS - Medicine & Health</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">CASS - Arts & Social Sciences</a></li>
+            <li><a href="#" class="hover:text-white hover:translate-x-1 transition-transform inline-block">CAVM - Agriculture</a></li>
+          </ul>
+        </div>
 
-        <p>
-          UR is dedicated to inclusivity, ensuring equitable access to education while aligning programs with labor
-          market needs and emerging trends like Artificial Intelligence and Aviation. Over its first decade, UR has
-          produced thousands of graduates who are driving Rwanda's transformation and making a global impact.
-        </p>
-
-        <p>
-          With a vision rooted in national development, the University of Rwanda is more than an institution of higher
-          learning; it is a beacon of hope, resilience, and innovation—empowering the next generation of leaders and
-          innovators to build a better Rwanda and a better world.
-        </p>
+        <!-- Col 4: Contact Info -->
+        <div>
+          <h3 class="text-lg font-semibold mb-4 border-b border-blue-800 pb-2 inline-block">Contact Us</h3>
+          <ul class="space-y-3 text-sm text-blue-200">
+            <li class="flex items-start gap-3">
+              <span>KK 737 Street, Gikondo<br>Kigali, Rwanda</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span>+250 788 123 456</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span>info@ur.ac.rw</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span>P.O Box 4285 Kigali</span>
+            </li>
+          </ul>
+        </div>
       </div>
-    </div>
-    <div>
 
-
-    </div>
-  </div>
-</body>
-
+      <!-- Copyright -->
+      <div class="mt-12 pt-8 border-t border-blue-900 text-center text-sm text-blue-300">
+        <p>&copy; 2025 University of Rwanda. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
 </html>
