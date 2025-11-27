@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yeah Meal</title>
+    <link href="../styles/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-black min-h-screen">
+    <!-- navbar starts here -->
+    <div
+      class="w-full flex items-center justify-between border-b border-slate-400/20 py-3 px-5 md:px-10"
+    >
+      <!-- logo side -->
+      <div class="logo">
+        <h1 class="text-2xl font-extrabold text-white">
+          Yeah
+          <span
+            class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+            >Meal</span
+          >
+        </h1>
+      </div>
+      <!-- links here -->
+      <div class="sm:flex items-center gap-x-7 hidden">
+        <a
+          href="./Home.html"
+          class="text-orange-600 text-xl font-semibold hover:text-orange-600 duration-200 leading-relaxed"
+          >Home</a
+        >
+        <a
+          href="./AboutUs.html"
+          class="text-white text-xl font-semibold hover:text-orange-600 duration-200 leading-relaxed"
+          >About</a
+        >
+        <a
+          href="./Contact.html"
+          class="text-white text-xl font-semibold hover:text-orange-600 duration-200 leading-relaxed"
+          >Contact Us</a
+        >
+      </div>
+      <!-- login or user button -->
+      <div>
+        <div id="login-button">
+          <a href="../pages/LoginRegister.html">
+          <button
+            class="cursor-pointer border border-yellow-800 text-xl font-semibold bg-linear-to-r from-orange-600 to-yellow-500 bg-clip-text text-transparent hover:bg-orange-700 duration-200 py-2 px-5"
+          >
+            Sign In
+          </button>
+          </a>
+        </div>
+        <div id="user" class="hidden">
+          <button
+            class="cursor-pointer text-white text-xl font-semibold border border-orange-600 hover:bg-orange-600 hover:text-black duration-200 py-2 px-5"
+          >
+            John Doe
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- hero section -->
+    <div class="w-full p-5 md:p-10 flex flex-col items-center sm:flex-row">
+      <!-- division for the description on the left side -->
+      <div class="desc flex flex-col gap-y-5">
+        <!-- big title -->
+        <div class="title">
+          <h1 class="text-5xl font-bold text-white">
+            Where
+            <span
+              class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+              >Craving</span
+            >
+            Meet
+            <span
+              class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+              >Perfect</span
+            >
+            Match
+          </h1>
+        </div>
+        <!-- downward text -->
+        <div class="downward-text flex flex-col gap-y-3">
+          <h1 class="text-slate-200 font-semibold leading-relaxed">
+            Discover bold flavors and unforgettable dishes in a place where
+            every craving is satisfied with the perfect bite , crafted just for
+            you.
+          </h1>
+          <!-- book your table button -->
+          <div class="button">
+            <a href="#book-table">
+            <button
+              class="cursor-pointer py-2 px-5 font-bold bg-black/10s border border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:bg-clip-border hover:to-yellow-500 duration-300"
+            >
+              BOOK YOUR TABLE
+            </button>
+            </a>
+          </div>
+        </div>
+        <!-- icons side -->
+        <div class="flex items-center gap-x-3">
+          <!-- status rating here ! -->
+          <div class="rating-status hidden sm:block">
+            <h1 class="text-white font-semibold text-xl">Average Rating</h1>
+          </div>
+          <div class="stars flex items-center gap-x-1">
+            <!-- stars icons here -->
+            <div class="stars-rating flex items-center">
+              <i data-lucide="star" class="text-yellow-600"></i>
+              <i data-lucide="star" class="text-yellow-600"></i>
+              <i data-lucide="star" class="text-yellow-600"></i>
+              <i data-lucide="star" class="text-yellow-600"></i>
+              <i data-lucide="star-half" class="text-yellow-600"></i>
+            </div>
+            <!-- rating with the numbers here -->
+            <div class="rating-number">
+              <h1 class="text-white font-semibold text-xl">4.8/5</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- division for the image on the right side -->
+      <div
+        class="hero-background-image h-[50vh] sm:h-[80vh] w-full bg-fit bg-center bg-contain bg-no-repeat"
+      ></div>
+    </div>
+
+    <!-- why choose us section -->
+    <div class="p-5 md:p-10">
+      <!-- the upper text side -->
+      <div class="text">
+        <!-- the why choose us text -->
+        <div class="title flex justify-center">
+          <h1 class="text-sm text-yellow-800 font-semibold leading-relaxed">
+            WHY CHOOSE US
+          </h1>
+        </div>
+        <!-- the desc for the title -->
+        <div class="desc w-full flex justify-center">
+          <h1 class="text-white font-bold text-xl md:text-3xl text-center">
+            WE PROVIDE ELEGANT SERVICE <br class="hidden md:block" />
+            FOR PEOPLE
+          </h1>
+        </div>
+      </div>
+      <!-- features section -->
+      <div
+        class="features grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10 justify-center rounded-xl py-10"
+      >
+        <!-- card 1 - Delicious Food -->
+        <div
+          class="py-8 w-full flex flex-col items-center text-center gap-y-4 mx-auto bg-orange-600/10 p-5 rounded-xl cursor-pointer hover:border hover:border-yellow-600 hover:scale-105 duration-300"
+        >
+          <!-- icon side -->
+          <div class="icon">
+            <i
+              data-lucide="utensils"
+              class="text-yellow-800"
+              width="100"
+              height="100"
+            ></i>
+          </div>
+
+          <!-- text -->
+          <div class="desc flex flex-col gap-y-3">
+            <h1 class="text-white text-xl font-bold">Delicious Food</h1>
+            <p class="text-gray-300">
+              Our dishes are full of fresh, bold flavors that you will love.
+            </p>
+          </div>
+        </div>
+        <!-- card 2 - relaxing  -->
+        <div
+          class="py-8 w-full flex flex-col items-center text-center gap-y-4 mx-auto bg-orange-600/10 p-5 rounded-xl cursor-pointer hover:border hover:border-yellow-600 hover:scale-105 duration-300"
+        >
+          <!-- icon side -->
+          <div class="icon">
+            <i
+              data-lucide="armchair"
+              class="text-yellow-800"
+              width="100"
+              height="100"
+            ></i>
+          </div>
+
+          <!-- text -->
+          <div class="desc flex flex-col gap-y-3">
+            <h1 class="text-white text-xl font-bold">Relaxing</h1>
+            <p class="text-gray-300">
+              Enjoy your meal in a cozy and welcoming for every occassion.
+            </p>
+          </div>
+        </div>
+        <!-- card 3 - friendly service  -->
+        <div
+          class="py-8 w-full flex flex-col items-center text-center gap-y-4 mx-auto bg-orange-600/10 p-5 rounded-xl cursor-pointer hover:border hover:border-yellow-600 hover:scale-105 duration-300"
+        >
+          <!-- icon side -->
+          <div class="icon">
+            <i
+              data-lucide="user-round-plus"
+              class="text-yellow-800"
+              width="100"
+              height="100"
+            ></i>
+          </div>
+
+          <!-- text -->
+          <div class="desc flex flex-col gap-y-3">
+            <h1 class="text-white text-xl font-bold">Friendly Service</h1>
+            <p class="text-gray-300">
+              Dedicated to ensuring seamless service with availability.
+            </p>
+          </div>
+        </div>
+        <!-- card 3 - fresh ingredients  -->
+        <div
+          class="py-8 w-full flex flex-col items-center text-center gap-y-4 mx-auto bg-orange-600/10 p-5 rounded-xl cursor-pointer hover:border hover:border-yellow-600 hover:scale-105 duration-300"
+        >
+          <!-- icon side -->
+          <div class="icon">
+            <i
+              data-lucide="refresh-ccw-dot"
+              class="text-yellow-800"
+              width="100"
+              height="100"
+            ></i>
+          </div>
+
+          <!-- text -->
+          <div class="desc flex flex-col gap-y-3">
+            <h1 class="text-white text-xl font-bold">Fresh Ingredients</h1>
+            <p class="text-gray-300">
+              We use best freshest ingredients to make every dish perfect.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- our special menu -->
+    <!-- parent div for the special menu -->
+    <div class="special-menu p-5 md:p-10 w-full bg-white/10">
+      <!-- first text before the cards -->
+      <div class="upper-content">
+        <!-- the title text here -->
+        <div class="title flex">
+          <h1 class="text-sm text-yellow-800 font-semibold leading-relaxed">
+            OUR SPECIAL MENU
+          </h1>
+        </div>
+        <div class="desc w-full flex flex-col lg:flex-row lg:justify-between">
+          <!-- text content side -->
+          <div class="flex flex-col gap-y-3">
+            <!-- the  -->
+            <h1 class="text-white font-bold text-xl md:text-3xl">
+              Savor Every Meal, Every Moment
+            </h1>
+            <div class="content py-3 md:w-[80%]">
+              <p class="text-gray-300 leading-relaxed">
+                Discover our tailored dining services designed to match your
+                day's rhythm. From energizing breakfasts to satisfying lunches
+                and elegant dinners.
+              </p>
+            </div>
+          </div>
+          <!-- view all menu button -->
+          <div class="button flex items-center justify-start">
+            <button
+              class="cursor-pointer py-2 px-5 font-bold bg-black/10s border border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:bg-clip-border hover:to-yellow-500 duration-300"
+            >
+              VIEW ALL MENU
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- cards section -->
+      <div class="py-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- card1 -->
+        <div class="cards">
+          <!-- background of the image -->
+          <div class="image card-1 h-[50vh] bg-cover bg-center bg-no-repeat">
+            <!-- hover black background -->
+            <div
+              class="h-[50vh] rounded-xl hover:bg-black/70 flex items-center justify-center group duration-300"
+            >
+              <!-- the inside button -->
+              <div
+                class="button hidden items-center justify-center group-hover:flex duration-300"
+              >
+                <button
+                  class="cursor-pointer py-2 px-5 font-bold bg-black/10s border border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:bg-clip-border hover:to-yellow-500 duration-300"
+                >
+                  BOOK A TABLE
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="contents">
+            <!-- title and price side -->
+            <div class="title flex items-center justify-between py-3">
+              <!-- product name -->
+              <div class="name">
+                <h1 class="text-yellow-800 text-xl font-semibold">
+                  Beef Skewers
+                </h1>
+              </div>
+              <!-- the product price -->
+              <div class="price">
+                <h1 class="text-yellow-800 font-semibold text-xl">$15.99</h1>
+              </div>
+            </div>
+            <div class="desc">
+              <h1 class="text-gray-300">
+                Delicious beeef skewers drizzled with a sweet chili glaze
+                perfect for the grill!
+              </h1>
+            </div>
+          </div>
+        </div>
+        <!-- card2 -->
+        <div class="cards">
+          <!-- background of the image -->
+          <div class="image card-2 h-[50vh] bg-cover bg-center bg-no-repeat">
+            <!-- hover black background -->
+            <div
+              class="h-[50vh] rounded-xl hover:bg-black/70 flex items-center justify-center group duration-300"
+            >
+              <!-- the inside button -->
+              <div
+                class="button hidden items-center justify-center group-hover:flex duration-300"
+              >
+                <button
+                  class="cursor-pointer py-2 px-5 font-bold bg-black/10s border border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:bg-clip-border hover:to-yellow-500 duration-300"
+                >
+                  BOOK A TABLE
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="contents">
+            <!-- title and price side -->
+            <div class="title flex items-center justify-between py-3">
+              <!-- product name -->
+              <div class="name">
+                <h1 class="text-yellow-800 text-xl font-semibold">
+                  Sushi California Rolls
+                </h1>
+              </div>
+              <!-- the product price -->
+              <div class="price">
+                <h1 class="text-yellow-800 font-semibold text-xl">$12.99</h1>
+              </div>
+            </div>
+            <div class="desc">
+              <h1 class="text-gray-300">
+                Delicious beeef skewers drizzled with a sweet chili glaze
+                perfect for the grill!
+              </h1>
+            </div>
+          </div>
+        </div>
+        <!-- card3 -->
+        <div class="cards">
+          <!-- background of the image -->
+          <div class="image card-3 h-[50vh] bg-cover bg-center bg-no-repeat">
+            <!-- hover black background -->
+            <div
+              class="h-[50vh] rounded-xl hover:bg-black/70 flex items-center justify-center group duration-300"
+            >
+              <!-- the inside button -->
+              <div
+                class="button hidden items-center justify-center group-hover:flex duration-300"
+              >
+                <button
+                  class="cursor-pointer py-2 px-5 font-bold bg-black/10s border border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:bg-clip-border hover:to-yellow-500 duration-300"
+                >
+                  BOOK A TABLE
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="contents">
+            <!-- title and price side -->
+            <div class="title flex items-center justify-between py-3">
+              <!-- product name -->
+              <div class="name">
+                <h1 class="text-yellow-800 text-xl font-semibold">
+                  Sea Fish Steak
+                </h1>
+              </div>
+              <!-- the product price -->
+              <div class="price">
+                <h1 class="text-yellow-800 font-semibold text-xl">$11.99</h1>
+              </div>
+            </div>
+            <div class="desc">
+              <h1 class="text-gray-300">
+                Delicious beeef skewers drizzled with a sweet chili glaze
+                perfect for the grill!
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Refined taste and exceptional feel section -->
+    <div
+      class="w-full p-5 md:p-10 bg-black flex flex-col lg:flex-row lg:gap-x-24 lg:items-center"
+    >
+      <!-- the feel image background here !! -->
+      <div class="img-div w-full flex flex-auto">
+        <div
+          class="image w-full h-[80vh] md:h-screen bg-cover bg-center bg-no-repeat feel-4 rounded-t-full"
+        ></div>
+      </div>
+
+      <!-- text description for this sections here !! -->
+      <div class="text py-20 flex-auto">
+        <!-- upper devision here -->
+        <div class="upper flex flex-col gap-y-3">
+          <!-- big title here -->
+          <div class="title">
+            <h1 class="text-white text-5xl md:text-7xl font-bold">
+              Refined
+              <span
+                class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+                >Taste</span
+              >,
+              <span
+                class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+                >Exceptional</span
+              >
+              Feel Where Meets
+              <span
+                class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+                >Flavors</span
+              >
+            </h1>
+          </div>
+          <!-- text contents here -->
+          <div class="desc">
+            <h1 class="text-gray-300">
+              Experience the harmony of refined taste and timeless elegancein
+              every moment. From artfully crafted dishes to warm, inviting
+              ambiances, we blend flavor and feeling to create a dining
+            </h1>
+          </div>
+        </div>
+        <!-- middle division here -->
+        <div class="middle py-5">
+          <!-- opening hours title -->
+          <div class="title">
+            <h1 class="text-white text-xl font-semibold">Opening Hours</h1>
+          </div>
+          <!-- the opening time listing here -->
+          <div class="time flex flex-col gap-y-2 py-3">
+            <h1 class="text-orange-700 font-semibold">
+              MON - THU (10:00 AM - 01:00 AM)
+            </h1>
+            <h1 class="text-orange-700 font-semibold">
+              FRI - SUN (11:00 AM - 10:00 PM)
+            </h1>
+          </div>
+        </div>
+        <!-- lower division here -->
+        <div class="low flex flex-col md:flex-row gap-8">
+          <div class="button">
+            <button
+              class="cursor-pointer py-2 px-5 font-bold border border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:bg-clip-border hover:to-yellow-500 duration-300"
+            >
+              BOOK A TABLE
+            </button>
+          </div>
+          <div class="contact flex items-center gap-x-2">
+            <i data-lucide="phone" class="text-yellow-800"></i>
+            <h1 class="text-white text-xl">+250 793 736 256</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- statistics side here -->
+    <div
+      class="stats p-5 md:p-10 w-full flex flex-col md:flex-row justify-between items-center gap-10 py-5"
+    >
+      <!-- Dishes -->
+      <div class="flex flex-col items-center text-center">
+        <h1 class="text-6xl md:text-7xl font-bold text-orange-600">8k</h1>
+        <p class="text-gray-300 mt-2 text-lg md:text-xl">
+          Dishes Served Monthly
+        </p>
+      </div>
+
+      <!-- Recipes -->
+      <div class="flex flex-col items-center text-center">
+        <h1 class="text-6xl md:text-7xl font-bold text-orange-600">60+</h1>
+        <p class="text-gray-300 mt-2 text-lg md:text-xl">
+          Unique Recipes Curated
+        </p>
+      </div>
+
+      <!-- Customers -->
+      <div class="flex flex-col items-center text-center">
+        <h1 class="text-6xl md:text-7xl font-bold text-orange-600">80%</h1>
+        <p class="text-gray-300 mt-2 text-lg md:text-xl">Repeat Customers</p>
+      </div>
+
+      <!-- Occasions -->
+      <div class="flex flex-col items-center text-center">
+        <h1 class="text-6xl md:text-7xl font-bold text-orange-600">600+</h1>
+        <p class="text-gray-300 mt-2 text-lg md:text-xl">
+          Special Occasions Celebrated
+        </p>
+      </div>
+    </div>
+
+    <!-- testimonials here -->
+    <div class="p-5 md:p-10 w-full bg-white/10">
+      <!-- upper side of the testimonial -->
+      <div class="upper w-full">
+        <!-- the title text here -->
+        <div class="title flex justify-center">
+          <h1 class="text-sm text-yellow-800 font-semibold leading-relaxed">
+            TESTIMONIALS
+          </h1>
+        </div>
+        <div class="desc flex justify-center">
+          <h1 class="text-white text-3xl md:text-4xl font-semibold text-center">
+            Our Diners Are Saying
+          </h1>
+        </div>
+      </div>
+      <div
+        class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 py-10"
+      >
+        <!-- testimonial 1  -->
+        <div class="test-1">
+          <!-- middle side of the testimonial -->
+          <div class="py-5">
+            <div class="icon w-full flex justify-center">
+              <i
+                data-lucide="quote"
+                class="text-orange-800"
+                width="90"
+                height="90"
+              ></i>
+            </div>
+            <!-- desc for the testimonial -->
+            <div class="desc">
+              <h1 class="text-gray-300 text-center text-xl line-clamp-4">
+                I absolutely loved the avocado toast toped with a poached egg!
+                The quality of the ingredients and the attention to detail in
+                the preparation madez it a stand out dish.
+              </h1>
+            </div>
+          </div>
+          <!-- lower side of the tesimonial -->
+          <div class="flex flex-col justify-center items-center">
+            <div
+              class="image feel-1 bg-cover bg-center h-16 w-16 rounded-full"
+            ></div>
+            <div class="data">
+              <h1 class="text-xl text-orange-600">Jonathan cj.</h1>
+              <h1 class="text-gray-500">Food Enthusia</h1>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial 2  -->
+        <div class="test-2">
+          <!-- middle side of the testimonial -->
+          <div class="py-5">
+            <div class="icon w-full flex justify-center">
+              <i
+                data-lucide="quote"
+                class="text-orange-800"
+                width="90"
+                height="90"
+              ></i>
+            </div>
+            <div class="desc">
+              <h1 class="text-gray-300 text-center text-xl line-clamp-4">
+                I absolutely loved the avocado toast toped with a poached egg!
+                The quality of the ingredients and the attention to detail in
+                the preparation madez it a stand out dish. I'm already looking
+                forward to my next visit for another round!
+              </h1>
+            </div>
+          </div>
+          <!-- lower side of the tesimonial -->
+          <div class="flex flex-col justify-center items-center">
+            <div
+              class="image feel-1 bg-cover bg-center h-16 w-16 rounded-full"
+            ></div>
+            <div class="data">
+              <h1 class="text-xl text-orange-600">Moniah Eve</h1>
+              <h1 class="text-gray-500">Food Enthusia</h1>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial 3  -->
+        <div class="test-3">
+          <!-- middle side of the testimonial -->
+          <div class="py-5">
+            <div class="icon w-full flex justify-center">
+              <i
+                data-lucide="quote"
+                class="text-orange-800"
+                width="90"
+                height="90"
+              ></i>
+            </div>
+            <div class="desc">
+              <h1 class="text-gray-300 text-center text-xl line-clamp-4">
+                I absolutely loved the avocado toast toped with a poached egg!
+                The quality of the ingredients and the attention to detail in
+                the preparation madez it a stand out dish. I'm already looking
+                forward to my next visit for another round!
+              </h1>
+            </div>
+          </div>
+          <!-- lower side of the tesimonial -->
+          <div class="flex flex-col justify-center items-center">
+            <div
+              class="image feel-1 bg-cover bg-center h-16 w-16 rounded-full"
+            ></div>
+            <div class="data">
+              <h1 class="text-xl text-orange-600">Ivan Mutete</h1>
+              <h1 class="text-gray-500">Food Enthusia</h1>
+            </div>
+          </div>
+        </div>
+        <!-- testimonial 4  -->
+        <div class="test-4">
+          <!-- middle side of the testimonial -->
+          <div class="py-5">
+            <div class="icon w-full flex justify-center">
+              <i
+                data-lucide="quote"
+                class="text-orange-800"
+                width="90"
+                height="90"
+              ></i>
+            </div>
+            <div class="desc">
+              <h1 class="text-gray-300 text-center text-xl line-clamp-4">
+                I absolutely loved the avocado toast toped with a poached egg!
+                The quality of the ingredients and the attention to detail in
+                the preparation madez it a stand out dish. I'm already looking
+                forward to my next visit for another round!
+              </h1>
+            </div>
+          </div>
+          <!-- lower side of the tesimonial -->
+          <div class="flex flex-col justify-center items-center">
+            <div
+              class="image feel-1 bg-cover bg-center h-16 w-16 rounded-full"
+            ></div>
+            <div class="data">
+              <h1 class="text-xl text-orange-600">Eric Doe</h1>
+              <h1 class="text-gray-500">Food Enthusia</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- book table form -->
+    <div class="w-full bg-black flex flex-col items-center p-5" id="book-table">
+      <div class="w-full lg:w-1/2">
+        <!-- Header -->
+        <div class="text-center mb-8">
+          <div class="flex items-center justify-center gap-4 mb-4">
+            <!-- sampling design -->
+            <!-- <div class="h-px w-16 bg-orange-600"></div> -->
+            <span class="text-orange-600 uppercase tracking-wider text-sm"
+              >Book a Table</span
+            >
+          </div>
+          <h1 class="text-4xl md:text-5xl text-white mb-4 font-semibold">
+            Make a Reservation
+          </h1>
+          <p class="text-gray-400 text-sm md:text-base">
+            Reserve your spot at Kitchen, where exceptional<br />sushi and an
+            unforgettable experience await.
+          </p>
+        </div>
+
+        <!-- Form -->
+        <form class="space-y-6">
+          <!-- Name Fields -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-white text-sm mb-2">First Name*</label>
+              <input
+                type="text"
+                class="w-full bg-white/5 border border-gray-800 text-white px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors placeholder:text-gray-500"
+                placeholder="First Name"
+              />
+            </div>
+            <div>
+              <label class="block text-white text-sm mb-2">Last Name*</label>
+              <input
+                type="text"
+                class="w-full bg-white/5 border border-gray-800 text-white px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors placeholder:text-gray-500"
+                placeholder="Last Name"
+              />
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label class="block text-white text-sm mb-2">Email Address*</label>
+            <input
+              type="email"
+              class="w-full bg-white/5 border border-gray-800 text-white px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors placeholder:text-gray-500"
+              placeholder="Email"
+            />
+          </div>
+
+          <!-- Phone and Time -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-white text-sm mb-2">Phone*</label>
+              <input
+                type="tel"
+                class="w-full bg-white/5 border border-gray-800 text-white px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors placeholder:text-gray-500"
+                placeholder="Phone Number"
+              />
+            </div>
+
+            <div>
+              <label class="block text-white text-sm mb-2">Time*</label>
+              <select
+                class="w-full bg-white/5 border border-gray-800 text-gray-500 px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors appearance-none cursor-pointer placeholder:text-gray-500"
+              >
+                <option class="text-gray-300">Enter The Time</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+                <option>10:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Date and Person -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-white text-sm mb-2">Date*</label>
+              <input
+                type="date"
+                class="w-full bg-white/5 border border-gray-800 text-white px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors placeholder:text-gray-500"
+              />
+            </div>
+            <div>
+              <label class="block text-white text-sm mb-2">Person*</label>
+              <select
+                class="w-full bg-white/5 border border-gray-800 text-gray-500 px-4 py-3 rounded focus:outline-none focus:border-orange-600 transition-colors appearance-none cursor-pointer"
+              >
+                <option>Number Of People</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-4">
+            <button
+              type="submit"
+              class="cursor-pointer w-full bg-transparent border-2 border-orange-600 text-orange-600 py-4 rounded uppercase tracking-wider text-sm font-semibold hover:bg-orange-600 hover:text-white transition-all duration-300"
+            >
+              Book Your Table
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="w-full bg-black/50 border-t border-slate-400/20 p-5 md:p-10">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h1 class="text-2xl font-extrabold text-white mb-4">
+            Yeah
+            <span
+              class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+            >
+              Meal
+            </span>
+          </h1>
+          <p class="text-gray-400">
+            Where passion meets flavor, and every dish tells a story.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-white font-bold text-xl mb-4">Quick Links</h3>
+          <div class="flex flex-col gap-2">
+            <a
+              href="./Home.html"
+              class="text-gray-400 hover:text-orange-600 duration-200"
+              >Home</a
+            >
+            <a
+              href="./AboutUs.html"
+              class="text-gray-400 hover:text-orange-600 duration-200"
+              >About</a
+            >
+            <a
+              href="./Contact.html"
+              class="text-gray-400 hover:text-orange-600 duration-200"
+              >Contact</a
+            >
+          </div>
+        </div>
+        <div>
+          <h3 class="text-white font-bold text-xl mb-4">Contact</h3>
+          <div class="text-gray-400 space-y-2">
+            <p>+250 793 736 256</p>
+            <p>info@yeahmeal.com</p>
+            <p>Kigali, Rwanda</p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="text-center text-gray-500 mt-8 pt-8 border-t border-slate-400/20"
+      >
+        <p>&copy; 2025 Yeah Meal. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+  <script src="../../node_modules/lucide/dist/umd/lucide.js"></script>
+  <script src="../scripts/index.js"></script>
+</html>

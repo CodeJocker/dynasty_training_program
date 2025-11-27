@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+.hero-background-image {
+    background-image: url('../assets/img3.jpg');
+}
+/* the background for the cards */
+
+.card-1 {
+    background-image: url('../assets/img1.jpg');
+}
+.card-2 {
+    background-image: url('../assets/img8.jpg');
+}
+.card-3 {
+    background-image: url('../assets/img7.jpg');
+}
+/* the background for the feel  */
+.feel-1{
+    background-image: url('../assets/feel1.jpg');
+}
+.feel-2{
+    background-image: url('../assets/feel2.jpg');
+}
+.feel-3{
+    background-image: url('../assets/feel3.jpg');
+}
+.feel-4{
+    background-image: url('../assets/feel4.jpg');
+}
+
+/* chefs images */
+.chef-1{
+    background-image: url('../assets/chefs1.jpg');
+}
+.chef-2{
+    background-image: url('../assets/chefs2.jpg');
+}
+.chef-3{
+    background-image: url('../assets/chefs3.jpg');
+}
+.chef-4{
+    background-image: url('../assets/chefs4.jpg');
+}
+.chef-5{
+    background-image: url('../assets/chefs5.jpg');
+}
+.chef-6{
+    background-image: url('../assets/chefs6.jpg');
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Yeah Meal</title>
+    <link href="../styles/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-black min-h-screen">
+    <!-- navbar starts here -->
+    <div
+      class="w-full flex items-center justify-between border-b border-slate-400/20 py-3 px-5 md:px-10"
+    >
+      <!-- logo side -->
+      <div class="logo">
+        <h1 class="text-2xl font-extrabold text-white">
+          Yeah
+          <span
+            class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent"
+            >Meal</span
+          >
+        </h1>
+      </div>
+      <!-- links here -->
+      <div class="sm:flex items-center gap-x-7 hidden">
+        <a
+          href="./Home.html"
+          class="text-white text-xl font-semibold hover:text-orange-600 duration-200 leading-relaxed"
+          >Home</a
+        >
+        <a
+          href="./AboutUs.html"
+          class="text-orange-600 text-xl font-semibold duration-200 leading-relaxed"
+          >About</a
+        >
+        <a
+          href="./Contact.html"
+          class="text-white text-xl font-semibold hover:text-orange-600 duration-200 leading-relaxed"
+          >Contact Us</a
+        >
+      </div>
+      <!-- login button -->
+      <div>
+        <a href="../pages/LoginRegister.html">
+          <button
+            class="cursor-pointer border border-yellow-800 text-xl font-semibold bg-linear-to-r from-orange-600 to-yellow-500 bg-clip-text text-transparent hover:bg-orange-700 duration-200 py-2 px-5"
+          >
+            Sign In
+          </button>
+          </a>
+      </div>
+    </div>
+
+    <!-- Hero Section with Video Background -->
+    <div class="relative w-full h-[60vh] overflow-hidden">
+      <!-- Video Background -->
+      <video
+        autoplay
+        loop
+        muted
+        playsinline
+        class="absolute top-0 left-0 w-full h-full object-cover"
+      >
+        <source src="../assets/videos/video4.mp4" type="video/mp4" />
+      </video>
+      <!-- Dark Overlay background here !! -->
+      <div class="absolute top-0 left-0 w-full h-full bg-black/70"></div>
+      <!-- Content -->
+      <div class="relative z-10 h-full flex flex-col items-center justify-center text-center px-5">
+        <div class="flex items-center justify-center gap-4 mb-4">
+          <div class="h-px w-16 bg-orange-600"></div>
+          <span class="text-orange-600 uppercase tracking-wider text-sm">Our Story</span>
+          <div class="h-px w-16 bg-orange-600"></div>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold text-white mb-4">
+          Welcome to
+          <span class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent">
+            Yeah Meal
+          </span>
+        </h1>
+        <p class="text-gray-300 text-lg md:text-xl max-w-3xl">
+          Where passion meets flavor, and every dish tells a story
+        </p>
+      </div>
+    </div>
+
+    <!-- Our Story Section -->
+    <div class="w-full p-5 md:p-10 bg-white/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <!-- Text Content -->
+          <div class="flex flex-col gap-y-5">
+            <div class="title">
+              <h1 class="text-sm text-yellow-800 font-semibold leading-relaxed">
+                SINCE 2010
+              </h1>
+              <h2 class="text-4xl md:text-5xl font-bold text-white mt-2">
+                Our
+                <span class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent">
+                  Journey
+                </span>
+              </h2>
+            </div>
+            <div class="desc space-y-4">
+              <p class="text-gray-300 leading-relaxed text-lg">
+                Yeah Meal began with a simple dream: to create a dining experience that combines exceptional cuisine with warm hospitality. What started as a small family restaurant has grown into a beloved culinary destination.
+              </p>
+              <p class="text-gray-300 leading-relaxed text-lg">
+                Our journey has been guided by our passion for fresh ingredients, innovative recipes, and the joy of bringing people together through food. Every dish we serve is crafted with care, celebrating both traditional flavors and modern culinary artistry.
+              </p>
+              <p class="text-gray-300 leading-relaxed text-lg">
+                Today, we continue to honor our roots while embracing new culinary adventures, always striving to exceed your expectations with every visit.
+              </p>
+            </div>
+          </div>
+          <!-- Image -->
+          <div class="h-[500px] bg-linear-to-br from-orange-600/20 to-yellow-600/20 rounded-xl flex items-center justify-center chef-3 bg-center bg-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Our Values Section -->
+    <div class="p-5 md:p-10">
+      <div class="text-center mb-10">
+        <h1 class="text-sm text-yellow-800 font-semibold leading-relaxed">
+          WHAT WE STAND FOR
+        </h1>
+        <h2 class="text-white font-bold text-3xl md:text-5xl mt-2">
+          Our Core
+          <span class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent">
+            Values
+          </span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Quality -->
+        <div class="bg-orange-600/10 p-8 rounded-xl text-center hover:border hover:border-yellow-600 hover:scale-105 duration-300 cursor-pointer">
+          <div class="flex justify-center mb-4">
+            <svg class="w-20 h-20 text-yellow-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-white text-2xl font-bold mb-3">Quality</h3>
+          <p class="text-gray-300">
+            We never compromise on the quality of our ingredients and preparation methods.
+          </p>
+        </div>
+
+        <!-- Passion -->
+        <div class="bg-orange-600/10 p-8 rounded-xl text-center hover:border hover:border-yellow-600 hover:scale-105 duration-300 cursor-pointer">
+          <div class="flex justify-center mb-4">
+            <svg class="w-20 h-20 text-yellow-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-white text-2xl font-bold mb-3">Passion</h3>
+          <p class="text-gray-300">
+            Every dish is prepared with love and dedication to culinary excellence.
+          </p>
+        </div>
+
+        <!-- Innovation -->
+        <div class="bg-orange-600/10 p-8 rounded-xl text-center hover:border hover:border-yellow-600 hover:scale-105 duration-300 cursor-pointer">
+          <div class="flex justify-center mb-4">
+            <svg class="w-20 h-20 text-yellow-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+            </svg>
+          </div>
+          <h3 class="text-white text-2xl font-bold mb-3">Innovation</h3>
+          <p class="text-gray-300">
+            We constantly evolve our menu with creative and exciting new flavors.
+          </p>
+        </div>
+
+        <!-- Community -->
+        <div class="bg-orange-600/10 p-8 rounded-xl text-center hover:border hover:border-yellow-600 hover:scale-105 duration-300 cursor-pointer">
+          <div class="flex justify-center mb-4">
+            <svg class="w-20 h-20 text-yellow-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-white text-2xl font-bold mb-3">Community</h3>
+          <p class="text-gray-300">
+            We're proud to be part of our community and serve our neighbors.
+          </p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Video Section -->
+    <div class="p-5 md:p-10">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-8">
+          <h1 class="text-sm text-yellow-800 font-semibold leading-relaxed">
+            EXPERIENCE THE ATMOSPHERE
+          </h1>
+          <h2 class="text-white font-bold text-3xl md:text-5xl mt-2">
+            See Us in
+            <span class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent">
+              Action
+            </span>
+          </h2>
+        </div>
+        <div class="relative w-full h-[500px] rounded-xl overflow-hidden group">
+          <video
+            controls
+            class="w-full h-full object-cover"
+            poster="../assets/img1.jpg"
+          >
+            <source src="../assets/videos/video4.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ready to book a table side -->
+    <div class="p-5 md:p-10 bg-white/10">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+          Ready to
+          <span class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent">
+            Experience
+          </span>
+          Yeah Meal?
+        </h2>
+        <p class="text-gray-300 text-lg mb-8">
+          Join us for an unforgettable dining experience. Book your table today!
+        </p>
+        <button
+          class="cursor-pointer py-3 px-8 font-bold bg-black/10s border-2 border-yellow-600 text-transparent bg-clip-text bg-linear-to-r from-orange-600 to-yellow-500 hover:text-white hover:bg-linear-to-r hover:from-orange-600 hover:to-yellow-500 duration-300 text-lg"
+        >
+          BOOK YOUR TABLE
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="w-full bg-black/50 border-t border-slate-400/20 p-5 md:p-10">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h1 class="text-2xl font-extrabold text-white mb-4">
+            Yeah
+            <span class="bg-linear-to-r from-orange-600 to-yellow-600 bg-clip-text text-transparent">
+              Meal
+            </span>
+          </h1>
+          <p class="text-gray-400">
+            Where passion meets flavor, and every dish tells a story.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-white font-bold text-xl mb-4">Quick Links</h3>
+          <div class="flex flex-col gap-2">
+            <a href="./Home.html" class="text-gray-400 hover:text-orange-600 duration-200">Home</a>
+            <a href="./AboutUs.html" class="text-gray-400 hover:text-orange-600 duration-200">About</a>
+            <a href="./Contact.html" class="text-gray-400 hover:text-orange-600 duration-200">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-white font-bold text-xl mb-4">Contact</h3>
+          <div class="text-gray-400 space-y-2">
+            <p>+250 793 736 256</p>
+            <p>info@yeahmeal.com</p>
+            <p>Kigali, Rwanda</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center text-gray-500 mt-8 pt-8 border-t border-slate-400/20">
+        <p>&copy; 2025 Yeah Meal. All rights reserved.</p>
+      </div>
+    </div>
+  </body>
+</html>
