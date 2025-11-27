@@ -21,61 +21,43 @@
       </div>
       <!-- navbar links -->
       <div class="links hidden lg:flex items-center gap-x-8">
-        <a href="" class="text-white hover:text-blue-600 duration-200">HOME</a>
-        <a href="" class="text-white hover:text-blue-600 duration-200"
+        <a href="#hello" class="text-white hover:text-blue-600 duration-200"
+          >HOME</a
+        >
+        <a href="#courses" class="text-white hover:text-blue-600 duration-200"
           >COURSES</a
         >
-        <a href="" class="text-white hover:text-blue-600 duration-200"
-          >TEACHERS</a
+        <a href="#services" class="text-white hover:text-blue-600 duration-200"
+          >SERVICES</a
         >
-        <a href="" class="text-white hover:text-blue-600 duration-200">PAGES</a>
-        <a href="" class="text-white hover:text-blue-600 duration-200">BLOG</a>
-        <a href="" class="text-white hover:text-blue-600 duration-200"
+        <a href="#membership" class="text-white hover:text-blue-600 duration-200"
+          >MEMBERSHIP</a
+        >
+        <a href="#blogs" class="text-white hover:text-blue-600 duration-200">BLOG</a>
+        <a href="#contact" class="text-white hover:text-blue-600 duration-200"
           >CONTACT</a
         >
       </div>
       <!-- login register plus the icons -->
       <div class="login-register flex items-center gap-x-5">
-        <!--    icons starts here  -->
-        <div class="icons md:flex items-center gap-x-3 hidden">
-          <div
-            class="cursor-pointer p-2 rounded-full hover:scale-105 duration-200 group"
-          >
-            <i
-              data-lucide="search"
-              class="text-white hover:text-blue-600 duration-200"
-            ></i>
-          </div>
-          <div
-            class="cursor-pointer p-2 rounded-full hover:scale-105 duration-200 group"
-          >
-            <i
-              data-lucide="heart"
-              class="text-white hover:text-red-600 duration-200"
-            ></i>
-          </div>
-          <div
-            class="cursor-pointer p-2 rounded-full hover:scale-105 duration-200 group"
-          >
-            <i
-              data-lucide="shopping-cart"
-              class="text-white hover:text-yellow-600 duration-200"
-            ></i>
-          </div>
-        </div>
         <!-- login register buttons here -->
         <div>
-          <button
-            class="cursor-pointer border bg-blue-800 border-gray-300/50 py-2 px-6 text-white text-lg font-semibold hover:bg-blue-900 hover:text-white hover:scale-105 duration-200"
-          >
-            Login/Register
-          </button>
+          <a href="./src/pages/Auth.html">
+            <button
+              class="cursor-pointer border bg-blue-800 border-gray-300/50 py-2 px-6 text-white text-lg font-semibold hover:bg-blue-900 hover:text-white hover:scale-105 duration-200"
+            >
+              Login/Register
+            </button>
+          </a>
         </div>
       </div>
     </div>
 
     <!-- hero section starts here -->
-    <div class="hero hero-section-bg bg-cover bg-center w-full h-[80vh]">
+    <section
+      id="hello"
+      class="hero hero-section-bg bg-cover bg-center w-full h-[80vh]"
+    >
       <div
         class="bg-black/70 w-full h-[80vh] flex flex-col items-center justify-center gap-y-5 px-3"
       >
@@ -121,14 +103,50 @@
           </button>
         </div>
       </div>
-    </div>
+    </section>
     <!-- partners side -->
-    <div>
-      <!-- after finding the icons -->
-    </div>
-
+    <section
+      class="w-full bg-slate-200/50 p-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"
+    >
+      <!-- card 1 goes here-->
+      <div class="flex items-center bg-white p-5 rounded-xl gap-x-5">
+        <!-- icon -->
+        <div class="p-2 bg-blue-600/20 rounded-full">
+          <i data-lucide="video" class="text-blue-600 w-7 h-7"></i>
+        </div>
+        <!-- desc -->
+        <div>
+          <h1>Video Training</h1>
+          <h1 class="text-sm text-gray-600">With Unlimited Courses</h1>
+        </div>
+      </div>
+      <!-- card 2 goes here -->
+      <div class="flex items-center bg-white p-5 rounded-xl gap-x-5">
+        <!-- icon -->
+        <div class="p-2 bg-blue-600/20 rounded-full">
+          <i data-lucide="book-open-check" class="text-blue-600 w-7 h-7"></i>
+        </div>
+        <!-- desc -->
+        <div>
+          <h1>Versatile Course</h1>
+          <h1 class="text-sm text-gray-600">With Unlimited Courses</h1>
+        </div>
+      </div>
+      <!-- card 3 goes here -->
+      <div class="flex items-center bg-white p-5 rounded-xl gap-x-5">
+        <!-- icon -->
+        <div class="p-2 bg-blue-600/20 rounded-full">
+          <i data-lucide="users-round" class="text-blue-600 w-7 h-7"></i>
+        </div>
+        <!-- desc -->
+        <div>
+          <h1>Expert Teachers</h1>
+          <h1 class="text-sm text-gray-600">With Unlimited Courses</h1>
+        </div>
+      </div>
+    </section>
     <!-- our services -->
-    <div class="px-5 py-10 bg-slate-200/50 min-h-[50vh]">
+    <section id="services" class="px-5 py-10 bg-slate-200/50 min-h-[50vh]">
       <!-- header or upper side here -->
       <div class="flex flex-col justify-center">
         <!-- icon and head goes here -->
@@ -171,7 +189,7 @@
               </div>
               <!-- textdescription side -->
               <div class="desc">
-                <h1 class="text-lg text-white/70 font-semibold">
+                <h1 class="text-lg text-gray-600/70">
                   Gain insights into how parents can support their childs
                   educational journey.
                 </h1>
@@ -182,7 +200,7 @@
           <div
             class="w-full h-[30vh] service-card-1 bg-cover bg-center rounded-xl"
           >
-            <div class="w-full h-[25vh] bg-black/10 rounded-xl"></div>
+            <div class="w-full h-[30vh] bg-black/10 rounded-xl"></div>
           </div>
         </div>
         <!-- evidence of learnt -->
@@ -207,7 +225,7 @@
               </div>
               <!-- textdescription side -->
               <div class="desc">
-                <h1 class="text-lg text-white/70 font-semibold">
+                <h1 class="text-lg text-gray-600/70">
                   Access a range of teaching strategies, lessons plans,
                   classroom management.
                 </h1>
@@ -218,7 +236,7 @@
           <div
             class="w-full h-[30vh] service-card-3 bg-cover bg-center rounded-xl"
           >
-            <div class="w-full h-[25vh] bg-black/10 rounded-xl"></div>
+            <div class="w-full h-[30vh] bg-black/10 rounded-xl"></div>
           </div>
         </div>
         <!-- exclusive advisor -->
@@ -243,7 +261,7 @@
               </div>
               <!-- textdescription side -->
               <div class="desc">
-                <h1 class="text-lg text-white/70 font-semibold">
+                <h1 class="text-lg text-gray-600/70">
                   Monotonocally conceptualize cutting edge convergence where as
                   B2C networks.
                 </h1>
@@ -254,14 +272,13 @@
           <div
             class="w-full h-[30vh] service-card-2 bg-cover bg-center rounded-xl"
           >
-            <div class="w-full h-[25vh] bg-black/10 rounded-xl"></div>
+            <div class="w-full h-[30vh] bg-black/10 rounded-xl"></div>
           </div>
         </div>
       </div>
-    </div>
-
+    </section>
     <!-- learn about edura education -->
-    <div
+    <section
       class="px-5 py-10 flex flex-col justify-between gap-x-24 lg:flex-row gap-y-8"
     >
       <!-- image div goes here -->
@@ -318,7 +335,7 @@
             </div>
             <!-- the description side div -->
             <div class="desc-div">
-              <h1 class="text-white line-clamp-2">
+              <h1 class="text-gray-800 line-clamp-2">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum
                 inventore ipsa ipsam fugiat tempore id at necessitatibus culpa
                 voluptatibus, autem exercitationem facere aperiam maxime nihil
@@ -347,7 +364,7 @@
             </div>
             <!-- the description side div -->
             <div class="desc-div">
-              <h1 class="text-white line-clamp-2">
+              <h1 class="text-gray-800 line-clamp-2">
                 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Soluta
                 commodi fugiat consequuntur libero repellendus et rerum nobis
                 animi voluptates voluptatibus doloremque, dignissimos quisquam!
@@ -383,10 +400,9 @@
           </button>
         </div>
       </div>
-    </div>
-
+    </section>
     <!-- course categories section goes here -->
-    <div class="px-5 py-10 bg-slate-200/50">
+    <section class="px-5 py-10 bg-slate-200/50">
       <!-- headers side goes here -->
       <div class="headers flex flex-col items-center gap-y-3">
         <!-- icon and head goes here -->
@@ -409,7 +425,7 @@
 
         <!-- the headers descriptions goes here -->
         <div class="flex justify-center">
-          <h1 class="text-white leading-relaxed text-center">
+          <h1 class="text-gray-800 leading-relaxed text-center">
             We offer fresh perspective and unique skills needed to address
             complex challenges and explore promising opportunities.
           </h1>
@@ -559,10 +575,9 @@
           </div>
         </div>
       </div>
-    </div>
-
+    </section>
     <!-- are you ready for this offer section -->
-    <div class="w-full">
+    <section class="w-full">
       <!-- image bg for the offers section -->
       <div class="w-full min-h-[50vh] offer-section-bg bg-cover bg-center">
         <div
@@ -611,10 +626,12 @@
           </div>
         </div>
       </div>
-    </div>
-
+    </section>
     <!-- popular courses section -->
-    <div class="w-full px-5 py-10 bg-slate-200/50 flex flex-col">
+    <section
+      id="courses"
+      class="w-full px-5 py-10 bg-slate-200/50 flex flex-col"
+    >
       <!-- headers side goes here -->
       <div class="headers flex flex-col items-center gap-y-3">
         <!-- icon and head goes here -->
@@ -1118,10 +1135,9 @@
           ></i>
         </button>
       </div>
-    </div>
-
+    </section>
     <!-- why choose us section -->
-    <div
+    <section
       class="px-5 py-10 flex flex-col justify-between gap-x-24 lg:flex-row gap-y-8"
     >
       <!-- right side contents here -->
@@ -1240,44 +1256,42 @@
       <div
         class="image-div about-us-image-3 w-full h-[60vh] bg-cover bg-center flex-auto rounded-xl"
       ></div>
-    </div>
-
+    </section>
     <!-- stats sections -->
-    <div
+    <section
       class="bg-blue-600 p-5 gap-y-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 min-h-[30vh] justify-center items-center"
     >
       <!-- first card -->
       <div class="flex flex-col gap-y-3">
-        <h1 class="text-center text-5xl font-semibold text-white">0k+</h1>
+        <h1 class="text-center text-5xl font-semibold text-white">2k+</h1>
         <h1 class="text-white text-center">
           <span class="font-semibold">Successfully</span> trained
         </h1>
       </div>
       <!-- second card -->
       <div class="flex flex-col gap-y-3">
-        <h1 class="text-center text-5xl font-semibold text-white">0k+</h1>
+        <h1 class="text-center text-5xl font-semibold text-white">2.9k+</h1>
         <h1 class="text-white text-center">
           <span class="font-semibold">Classes</span> completed
         </h1>
       </div>
       <!-- third card -->
       <div class="flex flex-col gap-y-3">
-        <h1 class="text-center text-5xl font-semibold text-white">0k+</h1>
+        <h1 class="text-center text-5xl font-semibold text-white">3k+</h1>
         <h1 class="text-white text-center">
           <span class="font-semibold">Satisfaction</span> rate
         </h1>
       </div>
       <!-- forth card -->
       <div class="flex flex-col gap-y-3">
-        <h1 class="text-center text-5xl font-semibold text-white">0k+</h1>
+        <h1 class="text-center text-5xl font-semibold text-white">5.6k+</h1>
         <h1 class="text-white text-center">
           <span class="font-semibold">Students</span> community
         </h1>
       </div>
-    </div>
-
+    </section>
     <!-- how does edura work -->
-    <div class="px-5 py-10">
+    <section class="px-5 py-10">
       <!-- header or upper side here -->
       <div class="flex flex-col justify-center">
         <!-- icon and head goes here -->
@@ -1356,7 +1370,7 @@
         <div class="py-10 w-full flex flex-col justify-center items-center">
           <!-- image side -->
           <div
-            class="course-bg-1 bg-cover bg-center w-[20vh] h-[20vh] rounded-full"
+            class="course-bg-5 bg-cover bg-center w-[20vh] h-[20vh] rounded-full"
           >
             <!-- icon top badge -->
             <div>
@@ -1380,11 +1394,9 @@
           </div>
         </div>
       </div>
-    </div>
-
+    </section>
     <!-- what students say about us section -->
-    <!-- what students say about us section -->
-    <div class="px-5 py-10 bg-slate-200/50">
+    <section class="px-5 py-10 bg-slate-200/50">
       <div class="upper-side-conntents">
         <!-- upper text blue -->
         <div class="flex items-center gap-x-1 justify-center">
@@ -1403,7 +1415,7 @@
         </div>
       </div>
       <!-- testimonial cards grid -->
-      <div class="py-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+      <section class="py-8 grid grid-cols-1 md:grid-cols-2 gap-8">
         <!-- first testimonial card -->
         <div
           class="bg-white p-5 rounded-xl shadow hover:scale-105 duration-300"
@@ -1477,11 +1489,11 @@
             <i data-lucide="quote" class="text-blue-600/50 w-16 h-16"></i>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </section>
 
     <!-- membership plans section -->
-    <div class="px-5 py-10">
+    <section id="membership" class="px-5 py-10">
       <!-- header -->
       <div class="flex flex-col justify-center pb-8">
         <div class="title flex items-center justify-center gap-x-1">
@@ -1627,10 +1639,10 @@
           </button>
         </div>
       </div>
-    </div>
+    </section>
 
     <!-- latest news and blogs section -->
-    <div class="px-5 py-10 bg-slate-200/50">
+    <section id="blogs" class="px-5 py-10 bg-slate-200/50">
       <!-- header -->
       <div class="flex flex-col justify-center pb-8">
         <div class="title flex items-center justify-center gap-x-1">
@@ -1759,10 +1771,10 @@
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
     <!-- newsletter subscription section -->
-    <div class="w-full bg-blue-800 px-5 py-16">
+    <section class="w-full bg-blue-800 px-5 py-16">
       <div class="max-w-4xl mx-auto">
         <!-- header goes here -->
         <div class="text-center pb-8">
@@ -1789,7 +1801,158 @@
           </button>
         </div>
       </div>
+    </section>
+
+     <!-- Contact Section -->
+<section id="contact" class="px-5 py-10 bg-slate-200/50">
+  <!-- Header -->
+  <div class="flex flex-col items-center gap-y-3 pb-8">
+    <div class="title flex items-center justify-center gap-x-1">
+      <i data-lucide="book-marked" class="text-blue-600"></i>
+      <h1 class="text-md text-blue-600 font-semibold">CONTACT US</h1>
     </div>
+    <div class="flex justify-center">
+      <h1 class="text-black text-3xl text-center font-semibold">
+        Get In Touch With Us
+      </h1>
+    </div>
+    <div class="flex justify-center">
+      <p class="text-gray-800 leading-relaxed text-center max-w-2xl">
+        Have questions or feedback? We’d love to hear from you. Reach out to our team for support, partnerships, or general inquiries.
+      </p>
+    </div>
+  </div>
+
+  <!-- Contact Form and Info -->
+  <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10">
+    <!-- Contact Form -->
+    <div class="bg-white p-8 rounded-xl shadow hover:scale-[1.01] duration-300">
+      <h2 class="text-2xl font-bold text-blue-800 mb-6">Send Us a Message</h2>
+      <form class="flex flex-col gap-y-5">
+        <div class="flex flex-col gap-y-2">
+          <label for="name" class="text-gray-700 font-semibold">Your Name</label>
+          <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            class="p-3 border border-gray-300 rounded-lg focus:outline-blue-600"
+            required
+          />
+        </div>
+        <div class="flex flex-col gap-y-2">
+          <label for="email" class="text-gray-700 font-semibold">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            class="p-3 border border-gray-300 rounded-lg focus:outline-blue-600"
+            required
+          />
+        </div>
+        <div class="flex flex-col gap-y-2">
+          <label for="subject" class="text-gray-700 font-semibold">Subject</label>
+          <input
+            type="text"
+            id="subject"
+            placeholder="Enter subject"
+            class="p-3 border border-gray-300 rounded-lg focus:outline-blue-600"
+            required
+          />
+        </div>
+        <div class="flex flex-col gap-y-2">
+          <label for="message" class="text-gray-700 font-semibold">Your Message</label>
+          <textarea
+            id="message"
+            rows="5"
+            placeholder="Type your message here..."
+            class="p-3 border border-gray-300 rounded-lg focus:outline-blue-600"
+            required
+          ></textarea>
+        </div>
+        <button
+          type="submit"
+          class="bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 duration-200 flex items-center justify-center gap-x-2 group"
+        >
+          <span>Send Message</span>
+          <i data-lucide="send" class="group-hover:translate-x-1 duration-200"></i>
+        </button>
+      </form>
+    </div>
+
+    <!-- Contact Info and Map -->
+    <div class="flex flex-col gap-y-8">
+      <!-- Contact Info -->
+      <div class="bg-white p-8 rounded-xl shadow hover:scale-[1.01] duration-300">
+        <h2 class="text-2xl font-bold text-blue-800 mb-6">Contact Information</h2>
+        <div class="flex flex-col gap-y-5">
+          <div class="flex items-center gap-x-3">
+            <i data-lucide="map-pin" class="text-blue-600 w-6 h-6"></i>
+            <div>
+              <h3 class="font-semibold">Our Address</h3>
+              <p class="text-gray-600">123 Education Street, Learning City, ED 12345</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-x-3">
+            <i data-lucide="phone" class="text-blue-600 w-6 h-6"></i>
+            <div>
+              <h3 class="font-semibold">Phone Number</h3>
+              <a href="https://wa.me/12345678900" class="text-blue-600">+1 234 567 8900</a>
+            </div>
+          </div>
+          <div class="flex items-center gap-x-3">
+            <i data-lucide="mail" class="text-blue-600 w-6 h-6"></i>
+            <div>
+              <h3 class="font-semibold">Email Address</h3>
+              <a href="mailto:info@edura.com" class="text-blue-600">info@edura.com</a>
+            </div>
+          </div>
+          <div class="flex items-center gap-x-3">
+            <i data-lucide="clock" class="text-blue-600 w-6 h-6"></i>
+            <div>
+              <h3 class="font-semibold">Working Hours</h3>
+              <p class="text-gray-600">Mon - Fri: 9:00 AM - 6:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="bg-white p-8 rounded-xl shadow hover:scale-[1.01] duration-300">
+        <h2 class="text-2xl font-bold text-blue-800 mb-4">Our Location</h2>
+        <div class="w-full h-64 rounded-lg overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d-122.084249684681!3d37.4220020798254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425dad8f%3A0x6c296c66619367e0!2sGoogleplex!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Media Links -->
+  <div class="max-w-4xl mx-auto text-center py-10">
+    <h2 class="text-2xl font-bold text-blue-800 mb-6">Connect With Us</h2>
+    <div class="flex justify-center gap-x-5">
+      <a href="#" class="cursor-pointer bg-blue-600 p-3 rounded-full hover:bg-blue-700 duration-200">
+        <i data-lucide="facebook" class="text-white w-6 h-6"></i>
+      </a>
+      <a href="#" class="cursor-pointer bg-blue-400 p-3 rounded-full hover:bg-blue-500 duration-200">
+        <i data-lucide="twitter" class="text-white w-6 h-6"></i>
+      </a>
+      <a href="#" class="cursor-pointer bg-red-600 p-3 rounded-full hover:bg-red-700 duration-200">
+        <i data-lucide="instagram" class="text-white w-6 h-6"></i>
+      </a>
+      <a href="#" class="cursor-pointer bg-blue-700 p-3 rounded-full hover:bg-blue-800 duration-200">
+        <i data-lucide="linkedin" class="text-white w-6 h-6"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
 
     <!-- footer section -->
     <footer
@@ -1891,9 +2054,7 @@
       </div>
       <!-- copyright -->
       <div class="border-t border-gray-700 pt-6 text-center">
-        <h1 class="text-gray-400">
-          © 2024 EDURA. All Rights Reserved. Designed with ❤️
-        </h1>
+        <h1 class="text-gray-400">© 2024 EDURA. All Rights Reserved.</h1>
       </div>
     </footer>
   </body>

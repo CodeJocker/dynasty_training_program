@@ -1,69 +1,74 @@
 @import "tailwindcss";
 
 .hero-section-bg {
-    background-image: url('../assets/chefs1.jpg');
+    background-image: url('../assets/Why you should choose an International Foundation Programme (IFP).jpg');
 }
 
 .service-card-1 {
-    background-image: url('../assets/chefs2.jpg');
+    background-image: url('../assets/Knowing\,\ avoiding\ the\ sticker\ shock\ of\ higher\ ed.jpg');
 }
 .service-card-2 {
-    background-image: url('../assets/chefs3.jpg');
+    background-image: url('../assets/DELIATEACHER\ -\ Best\ Online\ English\ Academy.jpg');
 }
 .service-card-3 {
-    background-image: url('../assets/chefs4.jpg');
+    background-image: url('../assets/download.jpg');
 }
 
 .about-us-image-1 {
-    background-image: url('../assets/chefs1.jpg');
+    background-image: url('../assets/32\ Bible\ Verses\ For\ College\ Students.jpg');
 }
 
 .about-us-image-2 {
-    background-image: url('../assets/chefs2.jpg');
+    background-image: url('../assets/APEC\ Schools\ unfurls\ new\ learning\ methods\ in\ time\ of\ pandemic.jpg');
 }
 
 .about-us-image-3 {
-    background-image: url('../assets/chefs3.jpg');
+    background-image: url('../assets/before\ exam.jpg');
 }
 
 /* offer section background bg */
 
 .offer-section-bg {
-    background-image: url('../assets/chefs6.jpg');
+    background-image: url('../assets/Creative\ Ways\ to\ Use\ Chromebooks\ in\ the\ Classroom.jpg');
 }
 
 /* courses background images goes here */
 
 .course-bg-1 {
-    background-image: url('../assets/img7.jpg');
+    background-image: url('../assets/Knowing\,\ avoiding\ the\ sticker\ shock\ of\ higher\ ed.jpg');
 }
 .course-bg-2 {
-    background-image: url('../assets/img2.jpg');
+    background-image: url('../assets/download\ \(1\).jpg');
 }
 .course-bg-3 {
-    background-image: url('../assets/img3.jpg');
+    background-image: url('../assets/download\ \(2\).jpg');
 }
 .course-bg-4 {
-    background-image: url('../assets/img4.jpg');
+    background-image: url('../assets/download\ \(3\).jpg');
 }
 .course-bg-5 {
-    background-image: url('../assets/img5.jpg');
+    background-image: url('../assets/32 Bible Verses For College Students.jpg');
 }
 .course-bg-6 {
-    background-image: url('../assets/img6.jpg');
+    background-image: url('../assets/APEC Schools unfurls new learning methods in time of pandemic.jpg');
 }
 
 /* user image bg */
 
 .user-image-bg-1 {
-    background-image: url('../assets/chefs1.jpg');
+    background-image: url('../assets/pte\ mock\ test\ free.jpg');
 }
 .user-image-bg-2 {
-    background-image: url('../assets/chefs2.jpg');
+    background-image: url('../assets/Graphic\ design\ classes\ near\ me_\ best\ in-person\ and\ virtual\ live\ classes.jpg');
 }
 .user-image-bg-3 {
-    background-image: url('../assets/chefs3.jpg');
+    background-image: url('../assets/Why\ you\ should\ choose\ an\ International\ Foundation\ Programme\ \(IFP\).jpg');
 }
 .user-image-bg-4 {
-    background-image: url('../assets/chefs4.jpg');
+    background-image: url('../assets/The\ Most\ Costly\ College\ Textbooks\ Online.jpg');
+}
+
+/* Smooth scrolling for in-page anchor links */
+html {
+    scroll-behavior: smooth;
 }
